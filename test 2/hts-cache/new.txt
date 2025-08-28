@@ -1,0 +1,4 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+18:18:33	779/779	---MCZ	200	added ('OK')	text/html	etag:W/%2230b-5db210a112062%22	http://ecligne.net/mecanique/1_modelisation/1_les_contacts/contact_cours.html	C:/Users/bapti/Desktop/SITE%20SII/test%202/ecligne.net/mecanique/1_modelisation/1_les_contacts/contact_cours.html	(from )
+18:18:34	494/494	---MCZ	404	error ('Not%20Found')	text/html	date:Thu,%2028%20Aug%202025%2016:17:51%20GMT	http://ecligne.net/robots.txt		(from )
+18:18:35	60983/60983	---M--	200	added ('OK')	application/x-shockwave-flash	etag:%22ee37-5db210a2321be%22	http://ecligne.net/mecanique/1_modelisation/1_les_contacts/contact_cours.swf	C:/Users/bapti/Desktop/SITE%20SII/test%202/ecligne.net/mecanique/1_modelisation/1_les_contacts/contact_cours.swf	(from http://ecligne.net/mecanique/1_modelisation/1_les_contacts/contact_cours.html)
